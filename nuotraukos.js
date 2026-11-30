@@ -20,7 +20,7 @@ const NUOTRAUKOS = [
   'DSCF1817.jpg',
   'DSCF1832.jpg',
   'DSCF1964.jpg',
-  'DSCF2038%20(1).jpg',
+  'DSCF2038.jpg',
   'DSCF2045.jpg',
   // ↓ naujas nuotraukas pridėk čia
 ];
