@@ -13,14 +13,12 @@
 // ============================================================
 
 const NUOTRAUKOS = [
-  'foto1.jpg',
-  'foto2.jpg',
-  'foto3.jpg',
-  'foto4.jpg',
-  'foto5.jpg',
-  'foto6.jpg',
-  'foto7.jpg',
-  'foto8.jpg',
-  'foto9.jpg',
+  'foto101.jpg',
+  'foto102.jpg',
+  'foto103.jpg',
+  'foto104.jpg',
+  'foto105.jpg',
+  'foto106.jpg',
+  'foto107.jpg',
   // ↓ naujas nuotraukas pridėk čia
 ];
